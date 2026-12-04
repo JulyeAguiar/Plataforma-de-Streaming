@@ -361,3 +361,101 @@ footer ul {
 footer li {
   margin: 0 10px;
 }
+
+
+/* ---------- Modo claro e modo noturno ---------- */
+/* O modo noturno continua sendo o padrão do site. */
+
+body.tema-claro {
+  background-color: #f5f6fa;
+  color: #20283b;
+}
+
+body.tema-claro header,
+body.tema-claro footer {
+  background-color: #e5eaf4;
+  color: #596579;
+}
+
+body.tema-claro nav a {
+  color: #20283b;
+}
+
+body.tema-claro nav a:hover {
+  color: #9a6500;
+}
+
+body.tema-claro .hero {
+  background-color: #e5eaf4;
+  color: #20283b;
+}
+
+body.tema-claro .cartoes article,
+body.tema-claro details,
+body.tema-claro .formulario,
+body.tema-claro .destaque {
+  background-color: #ffffff;
+  color: #20283b;
+}
+
+body.tema-claro .cartao img,
+body.tema-claro .detalhe figure img {
+  background-color: #e5eaf4;
+}
+
+body.tema-claro .cartao p,
+body.tema-claro .detalhe figcaption {
+  color: #596579;
+}
+
+body.tema-claro input,
+body.tema-claro select {
+  background-color: #ffffff;
+  color: #20283b;
+  border-color: #c5ccda;
+}
+
+body.tema-claro .formulario {
+  border-color: #c5ccda;
+}
+
+body.tema-claro a {
+  color: #9a6500;
+}
+
+body.tema-claro a:hover {
+  color: #704900;
+}
+
+body.tema-claro .botao {
+  color: #20283b;
+}
+
+body.tema-claro .botao-claro {
+  background-color: transparent;
+  color: #8a5b00;
+}
+
+body.tema-claro .botao-claro:hover {
+  background-color: #dce3ef;
+  color: #20283b;
+}
+
+#botao-tema {
+  min-width: 44px;
+  padding: 8px 12px;
+  font-size: 1.1em;
+}
+
+body,
+header,
+footer,
+.hero,
+.cartoes article,
+details,
+.formulario,
+.destaque,
+input,
+select {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
