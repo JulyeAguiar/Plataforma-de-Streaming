@@ -21,6 +21,7 @@ formulario.addEventListener("submit", function (evento) {
   } else {
     localStorage.setItem("nome", nome);
     localStorage.setItem("email", email.toLowerCase());
+    localStorage.setItem("nascimento", document.getElementById("nascimento").value);
     localStorage.setItem("senha", senha);
     window.location.href = "login.html";
   }

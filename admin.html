@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin – Zênite</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Zênite</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li>
+          <button class="botao botao-claro" id="botao-tema" type="button"
+                  aria-label="Ativar modo claro" title="Ativar modo claro">☀️</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <form class="formulario" id="form-admin">
+      <h1>Cadastrar usuários</h1>
+
+      <label for="nome">Nome do usuário</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <button class="botao" type="submit" id="cadastrar">Cadastrar</button>
+      <button class="botao botao-claro" type="button" id="limpar">Limpar campos</button>
+    </form>
+
+    <section>
+      <h2>Usuários cadastrados</h2>
+      <label for="pesquisa">Pesquisar</label>
+      <input type="search" id="pesquisa" placeholder="Nome ou e-mail">
+      <ul id="lista"></ul>
+      <button class="botao botao-claro" type="button" id="excluir-todos">Excluir todos</button>
+    </section>
+  </main>
+
+  <footer>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="https://www.linkedin.com/in/julia-watanabe-dias-44488b435/" target="_blank" rel="noopener">Currículo – Julia Watanabe</a></li>
+      <li><a href="https://www.linkedin.com/in/emanueli-oliveira-3947653a2" target="_blank" rel="noopener">Currículo – Emanuely Oliveira</a></li>
+      <li><a href="https://www.linkedin.com/in/julye-aguiar-1106b032a" target="_blank" rel="noopener">Currículo – Julye Aguiar</a></li>
+    </ul>
+    <p>Zênite – projeto acadêmico de Programação Web Front-end · Grupo 2</p>
+  </footer>
+
+  <script src="js/admin.js"></script>
+  <script src="js/tema.js"></script>
+</body>
+</html>
